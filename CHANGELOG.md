@@ -2,6 +2,11 @@
 
 **English** · [Tiếng Việt](CHANGELOG.vi.md)
 
+## v1.2.2 — 2026-12-01
+
+- Require Alpine libxml2 2.13.9-r2 or later when building the PostgreSQL image.
+- The lab image with r2 passed the Compose smoke test and restored a live database backup with 37 matching migrations. Trivy reported zero High or Critical findings on that image. Device authentication, authorization and accounting were observed after deployment.
+
 ## v1.2.1 — 2026-11-26
 
 - Split Admin API request dispatch into dedicated handlers for login, devices, identities, policies, logs, Syslog and alerts.

@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) · **Tiếng Việt**
 
+## v1.2.2 — 01/12/2026
+
+- Image PostgreSQL yêu cầu libxml2 của Alpine từ 2.13.9-r2 trở lên khi build.
+- Image thử nghiệm dùng r2 đã đạt Compose smoke test và khôi phục bản sao lưu dữ liệu thật với 37 migration khớp. Trivy ghi nhận 0 High và 0 Critical trên image này. Sau triển khai đã xác nhận xác thực, cấp quyền và ghi accounting từ thiết bị.
+
 ## v1.2.1 — 26/11/2026
 
 - Tách điều phối Admin API thành các handler riêng cho đăng nhập, thiết bị, tài khoản, policy, log, Syslog và cảnh báo.
